@@ -86,6 +86,8 @@ I (try to) adhere to the principles of [Slow Science](http://slow-science.org/).
 
 ##### News
 ---
+Nov 2026 &ensp; Selected as an Area Chair for CVPR 2027.
+
 Oct 2026 &ensp; Selected to be one ELLIS Scholar.
 
 Oct 2026 &ensp; One IJCV paper accepted.
