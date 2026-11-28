@@ -96,9 +96,9 @@ Sep 2026 &ensp; One EuroSys'27 paper accepted.
 
 Sep 2026 &ensp; Invited to be one Mentor of Doctor Consortium on BMVC 2026.
 
-July 2026 &ensp; Selected as SPC of AAAI2027.
+Jul 2026 &ensp; Selected as SPC of AAAI2027.
 
-July 2026 &ensp; Give a Keynote Speech 'Accelerating Deep Learning Models' at The 8th International Conference on Application Intelligence and Blockchain Security  ([link](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192869&copyownerid=197614)).
+Jul 2026 &ensp; Give a Keynote Speech 'Accelerating Deep Learning Models' at The 8th International Conference on Application Intelligence and Blockchain Security  ([link](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192869&copyownerid=197614)).
 
 
 Feb 2026  &ensp; One ICLR paper accepted.
