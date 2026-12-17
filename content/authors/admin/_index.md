@@ -86,6 +86,10 @@ I (try to) adhere to the principles of [Slow Science](http://slow-science.org/).
 
 ##### News
 ---
+Dec 2026 &ensp; Joined the journal of Pattern Recognition as an Associate Editor.
+
+Dec 2026 &ensp; One ICLR 2027 paper accepted.
+
 Nov 2026 &ensp; Selected as an Area Chair for CVPR 2027.
 
 Oct 2026 &ensp; Selected to be one ELLIS Scholar.
@@ -110,14 +114,6 @@ Nov 2025  &ensp; One TPAMI paper accepted.
 Sep 2025  &ensp; Received NVIDIA Academic Grant.
 
 Jun 2025 &ensp; I become a member of ELLIS ([link](https://ellis.eu/members)).
-
-Apr 2025 &ensp; Dr. Chen Chen and I are chairing BMVC2025 workshops. You are more than welcome to apply to organise a workshop ([link](https://bmvc2025.bmva.org/calls/call-for-workshops/)).
-
-Mar 2025 &ensp; We are organising a workshop ([UAVs in Multimedia: Capturing the World from a New Perspective](https://www.zdzheng.xyz/ACMMM2025Workshop-UAV/)) on [ACM MM 2025](https://acmmm2025.org/).
-
-Feb 2024 &ensp; Two CVPR 2024 papers are accepted and one is 'highlight'.
-
-Feb 2024 &ensp; I serve as an Associate Editor of Neurocomputing.
 
 &nbsp;
 
